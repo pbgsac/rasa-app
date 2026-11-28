@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T16:54:01Z",
+ "updatedAt": "2026-11-28T23:42:11Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -859,18 +859,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614933_pic.jpeg"
     },
     {
-     "name": "Jesus Medina",
-     "number": null,
-     "pos": "-",
-     "born": "-",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/458822_pic.jpeg"
-    },
-    {
      "name": "Bastian Meneses",
      "number": null,
      "pos": "-",
@@ -917,6 +905,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/235028_pic.png"
+    },
+    {
+     "name": "Said Quijano",
+     "number": null,
+     "pos": "-",
+     "born": "-",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/148644_pic.png"
     },
     {
      "name": "David Raines",
