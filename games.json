@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/schedules.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-11-30T00:17:58Z",
+ "updatedAt": "2026-11-30T11:37:00Z",
  "games": [
   {
    "date": "2026-09-10",
@@ -1835,7 +1835,7 @@
    "awayScore": 1,
    "number": "d1-12-45",
    "gameId": "2579599",
-   "status": "",
+   "status": "Final",
    "officials": [
     "billy Cheng",
     "Mike Lynch",
@@ -1852,7 +1852,7 @@
    "awayScore": 1,
    "number": "d2-11-42",
    "gameId": "2579627",
-   "status": "",
+   "status": "Final",
    "officials": [
     "Peter Klausner"
    ]
@@ -1867,7 +1867,7 @@
    "awayScore": null,
    "number": "d1-12-46",
    "gameId": "2579600",
-   "status": "",
+   "status": "-",
    "officials": [
     "Conor Niemi"
    ]
@@ -1882,7 +1882,7 @@
    "awayScore": 1,
    "number": "d1-12-47",
    "gameId": "2579601",
-   "status": "",
+   "status": "Final",
    "officials": [
     "Mike Laing",
     "Gavin Laing",
@@ -1899,7 +1899,7 @@
    "awayScore": 3,
    "number": "d1-12-48",
    "gameId": "2579602",
-   "status": "",
+   "status": "Final",
    "officials": [
     "Sean Davies",
     "Darman Nair",
@@ -1916,7 +1916,7 @@
    "awayScore": null,
    "number": "d2-11-41",
    "gameId": "2579626",
-   "status": "",
+   "status": "-",
    "officials": [
     "Harry Rahiman"
    ]
@@ -1931,7 +1931,7 @@
    "awayScore": null,
    "number": "d2-11-43",
    "gameId": "2579628",
-   "status": "",
+   "status": "-",
    "officials": [
     "Emre Ogutcen"
    ]
@@ -1946,7 +1946,7 @@
    "awayScore": null,
    "number": "d2-11-44",
    "gameId": "2579629",
-   "status": "",
+   "status": "-",
    "officials": [
     "Ernesto De Marco"
    ]
