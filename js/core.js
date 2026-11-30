@@ -70,9 +70,7 @@ function loadGames(data){
 const USERS = {
   "manager@hammers.demo":{role:"manager", name:"Alex Morgan", team:"HAMMERS FC"},
   "ref@rasa.demo":{role:"referee", name:"Demo Referee", resetRequested:"Nov 5"},
-  "admin@rasa.demo":{role:"admin", name:"League Admin"},
-  // League president. Only a SHA-256 hash of the password is stored here, never the password itself.
-  "president@rasasoccer.ca":{role:"admin", name:"D. Pascual", title:"President", pwHash:"924c22b7c99d6d27aa74ac0997ace8b45d3b90f4e07b4864c974a328b641471e"}
+  "admin@rasa.demo":{role:"admin", name:"League Admin"}
 };
 const ROLE_LABEL = {manager:"Manager", referee:"Referee", admin:"Administrator", player:"Player"};
 Object.values(USERS).forEach(u=>u.confirmed=true);
