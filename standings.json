@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/standings.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-11-30T00:17:58Z",
+ "updatedAt": "2026-12-01T02:06:06Z",
  "divisions": [
   {
    "name": "Division 1",
@@ -21,16 +21,16 @@
     },
     {
      "team": "RFC HIBS",
-     "gp": 11,
-     "w": 9,
+     "gp": 12,
+     "w": 10,
      "l": 1,
      "t": 1,
      "d": 0,
-     "pts": 28,
-     "gf": 41,
-     "ga": 9,
-     "diff": 32,
-     "streak": "W4"
+     "pts": 31,
+     "gf": 45,
+     "ga": 10,
+     "diff": 35,
+     "streak": "W5"
     },
     {
      "team": "AC Richmond",
@@ -73,16 +73,16 @@
     },
     {
      "team": "Rangers FC",
-     "gp": 11,
+     "gp": 12,
      "w": 2,
-     "l": 8,
+     "l": 9,
      "t": 1,
      "d": 0,
      "pts": 7,
-     "gf": 7,
-     "ga": 32,
-     "diff": -25,
-     "streak": "W1"
+     "gf": 8,
+     "ga": 36,
+     "diff": -28,
+     "streak": "L1"
     },
     {
      "team": "Heatherbrae",
@@ -117,29 +117,29 @@
    "rows": [
     {
      "team": "Richlads FC",
-     "gp": 11,
-     "w": 6,
+     "gp": 12,
+     "w": 7,
      "l": 2,
      "t": 3,
      "d": 0,
-     "pts": 21,
-     "gf": 45,
-     "ga": 15,
-     "diff": 30,
-     "streak": "W1"
+     "pts": 24,
+     "gf": 48,
+     "ga": 17,
+     "diff": 31,
+     "streak": "W2"
     },
     {
      "team": "Hammers FC",
-     "gp": 11,
-     "w": 6,
+     "gp": 12,
+     "w": 7,
      "l": 2,
      "t": 3,
      "d": 0,
-     "pts": 21,
-     "gf": 35,
-     "ga": 21,
-     "diff": 14,
-     "streak": "W1"
+     "pts": 24,
+     "gf": 38,
+     "ga": 23,
+     "diff": 15,
+     "streak": "W2"
     },
     {
      "team": "RUFC Graduates",
@@ -156,16 +156,16 @@
     },
     {
      "team": "Club Ireland Rovers",
-     "gp": 11,
-     "w": 4,
+     "gp": 12,
+     "w": 5,
      "l": 3,
      "t": 4,
      "d": 0,
-     "pts": 16,
-     "gf": 19,
-     "ga": 22,
-     "diff": -3,
-     "streak": "W1"
+     "pts": 19,
+     "gf": 22,
+     "ga": 24,
+     "diff": -2,
+     "streak": "W2"
     },
     {
      "team": "EPFC Lions",
@@ -182,42 +182,42 @@
     },
     {
      "team": "Lion Rock",
-     "gp": 12,
+     "gp": 13,
      "w": 3,
-     "l": 4,
+     "l": 5,
      "t": 5,
      "d": 0,
      "pts": 14,
-     "gf": 21,
-     "ga": 22,
-     "diff": -1,
-     "streak": "L3"
+     "gf": 23,
+     "ga": 25,
+     "diff": -2,
+     "streak": "L4"
     },
     {
      "team": "Mainland United",
-     "gp": 12,
+     "gp": 13,
      "w": 4,
-     "l": 7,
+     "l": 8,
      "t": 1,
      "d": 0,
      "pts": 13,
-     "gf": 29,
-     "ga": 35,
-     "diff": -6,
-     "streak": "L1"
+     "gf": 31,
+     "ga": 38,
+     "diff": -7,
+     "streak": "L2"
     },
     {
      "team": "West Coast Current",
-     "gp": 11,
+     "gp": 12,
      "w": 0,
-     "l": 10,
+     "l": 11,
      "t": 1,
      "d": 0,
      "pts": 1,
-     "gf": 5,
-     "ga": 79,
-     "diff": -74,
-     "streak": "L6"
+     "gf": 7,
+     "ga": 82,
+     "diff": -75,
+     "streak": "L7"
     }
    ]
   },
