@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/schedules.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-12-01T02:06:06Z",
+ "updatedAt": "2026-12-01T19:18:08Z",
  "games": [
   {
    "date": "2026-09-10",
@@ -1962,7 +1962,9 @@
    "number": "m-13-33",
    "gameId": "2580364",
    "status": "",
-   "officials": []
+   "officials": [
+    "Conor Niemi"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -1975,7 +1977,9 @@
    "number": "m-13-34 / 2-12-C17",
    "gameId": "2580365",
    "status": "",
-   "officials": []
+   "officials": [
+    "Ernesto De Marco"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -1988,33 +1992,9 @@
    "number": "m-13-35 / 2-12-C18",
    "gameId": "2580366",
    "status": "",
-   "officials": []
-  },
-  {
-   "date": "2026-12-06",
-   "time": "11:00",
-   "home": "RANGERS FC",
-   "away": "UNITED FC",
-   "venue": "MacNeil North",
-   "homeScore": null,
-   "awayScore": null,
-   "number": "d1-13-50",
-   "gameId": "2579604",
-   "status": "",
-   "officials": []
-  },
-  {
-   "date": "2026-12-06",
-   "time": "11:00",
-   "home": "RUFC GRADUATES",
-   "away": "WEST COAST CUR.",
-   "venue": "MacNeil South",
-   "homeScore": null,
-   "awayScore": null,
-   "number": "d2-12-45",
-   "gameId": "2579630",
-   "status": "",
-   "officials": []
+   "officials": [
+    "Sean Davies"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -2027,46 +2007,71 @@
    "number": "d2-12-46",
    "gameId": "2579631",
    "status": "",
-   "officials": []
+   "officials": [
+    "Peter Klausner"
+   ]
   },
   {
    "date": "2026-12-06",
-   "time": "13:00",
-   "home": "UNICORN FC",
-   "away": "HEATHERBRAE",
-   "venue": "Hugh Boyd Oval",
+   "time": "12:00",
+   "home": "RANGERS FC",
+   "away": "UNITED FC",
+   "venue": "Hugh Boyd - Blue",
    "homeScore": null,
    "awayScore": null,
-   "number": "d1-13-51",
-   "gameId": "2579605",
+   "number": "d1-13-50",
+   "gameId": "2579604",
    "status": "",
-   "officials": []
+   "officials": [
+    "Mike Laing"
+   ]
   },
   {
    "date": "2026-12-06",
    "time": "13:00",
    "home": "RFC HIBS",
    "away": "FREEBIRD FC",
-   "venue": "Richmond High",
+   "venue": "Hugh Boyd - Red",
    "homeScore": null,
    "awayScore": null,
    "number": "d1-13-52",
    "gameId": "2579606",
    "status": "",
-   "officials": []
+   "officials": [
+    "bob briza",
+    "Don Taylor",
+    "Jon Lee"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "13:00",
+   "home": "RUFC GRADUATES",
+   "away": "WEST COAST CUR.",
+   "venue": "Minoru Oval",
+   "homeScore": null,
+   "awayScore": null,
+   "number": "d2-12-45",
+   "gameId": "2579630",
+   "status": "",
+   "officials": [
+    "Bruce Yung"
+   ]
   },
   {
    "date": "2026-12-06",
    "time": "13:00",
    "home": "LION ROCK",
    "away": "HAMMERS FC",
-   "venue": "McNair",
+   "venue": "Hugh Boyd Oval",
    "homeScore": null,
    "awayScore": null,
    "number": "d2-12-47",
    "gameId": "2579632",
    "status": "",
-   "officials": []
+   "officials": [
+    "Dusko Jovic"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -2079,7 +2084,26 @@
    "number": "d2-12-48",
    "gameId": "2579633",
    "status": "",
-   "officials": []
+   "officials": [
+    "Kanwal Sangha"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "time": "15:00",
+   "home": "UNICORN FC",
+   "away": "HEATHERBRAE",
+   "venue": "Hugh Boyd - Red",
+   "homeScore": null,
+   "awayScore": null,
+   "number": "d1-13-51",
+   "gameId": "2579605",
+   "status": "",
+   "officials": [
+    "Conor Niemi",
+    "Mike Lynch",
+    "Darman Nair"
+   ]
   },
   {
    "date": "2026-12-10",
