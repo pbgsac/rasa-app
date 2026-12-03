@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T16:08:00Z",
+ "updatedAt": "2026-12-03T18:10:55Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -763,6 +763,18 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/126479_pic.jpeg"
     },
     {
+     "name": "Sheldon Cabeltes",
+     "number": null,
+     "pos": "-",
+     "born": "'00",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/235085_pic.jpg"
+    },
+    {
      "name": "Marco Castro",
      "number": null,
      "pos": "-",
@@ -905,18 +917,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/235028_pic.png"
-    },
-    {
-     "name": "Said Quijano",
-     "number": null,
-     "pos": "-",
-     "born": "-",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/148644_pic.png"
     },
     {
      "name": "David Raines",
@@ -2820,6 +2820,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/407289_pic.jpeg"
+    },
+    {
+     "name": "Bryan Pak Hung Wong",
+     "number": null,
+     "pos": "-",
+     "born": "'88",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/279522_pic.JPG"
     },
     {
      "name": "For Chun Yiu",
@@ -5995,7 +6007,7 @@
     },
     {
      "name": "Cho Wai Chan",
-     "number": null,
+     "number": 26,
      "pos": "-",
      "born": "'88",
      "gp": 0,
