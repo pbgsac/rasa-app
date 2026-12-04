@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T18:10:55Z",
+ "updatedAt": "2026-12-04T19:04:42Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -36,9 +36,9 @@
      "number": 11,
      "pos": "-",
      "born": "'94",
-     "gp": 4,
+     "gp": 5,
      "g": 5,
-     "a": 4,
+     "a": 5,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/149666_pic.jpg"
@@ -56,6 +56,18 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/560316_pic.jpg"
     },
     {
+     "name": "Tawfiq Jamal",
+     "number": 15,
+     "pos": "-",
+     "born": "'94",
+     "gp": 6,
+     "g": 4,
+     "a": 5,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/125734_pic.jpg"
+    },
+    {
      "name": "David Basso",
      "number": 18,
      "pos": "-",
@@ -66,18 +78,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/610815_pic.jpg"
-    },
-    {
-     "name": "Tawfiq Jamal",
-     "number": 15,
-     "pos": "-",
-     "born": "'94",
-     "gp": 5,
-     "g": 3,
-     "a": 5,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/125734_pic.jpg"
     },
     {
      "name": "Wyatt Pinder",
@@ -102,6 +102,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/173687_pic.jpg"
+    },
+    {
+     "name": "Jovan Dhillon",
+     "number": 7,
+     "pos": "-",
+     "born": "'99",
+     "gp": 4,
+     "g": 2,
+     "a": 4,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/173682_pic.jpeg"
     },
     {
      "name": "Taiyo Bell",
@@ -140,16 +152,16 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/273580_pic.jpg"
     },
     {
-     "name": "Jovan Dhillon",
-     "number": 7,
+     "name": "Shaqil Rahemtulla",
+     "number": 31,
      "pos": "-",
-     "born": "'99",
-     "gp": 3,
-     "g": 1,
-     "a": 4,
+     "born": "'94",
+     "gp": 2,
+     "g": 0,
+     "a": 2,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/173682_pic.jpeg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/136704_pic.jpeg"
     },
     {
      "name": "Syed Naeem Ahmed",
@@ -186,18 +198,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/584187_pic.png"
-    },
-    {
-     "name": "Shaqil Rahemtulla",
-     "number": 31,
-     "pos": "-",
-     "born": "'94",
-     "gp": 1,
-     "g": 0,
-     "a": 1,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/136704_pic.jpeg"
     },
     {
      "name": "Ariyan Adrakar",
@@ -3270,21 +3270,33 @@
      "number": 10,
      "pos": "-",
      "born": "'94",
-     "gp": 8,
-     "g": 7,
-     "a": 5,
+     "gp": 9,
+     "g": 8,
+     "a": 6,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/149661_pic.jpg"
+    },
+    {
+     "name": "Silas Hussey",
+     "number": null,
+     "pos": "-",
+     "born": "'04",
+     "gp": 4,
+     "g": 5,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/611052_pic.JPG"
     },
     {
      "name": "Nathan Fong",
      "number": null,
      "pos": "-",
      "born": "'04",
-     "gp": 6,
+     "gp": 7,
      "g": 5,
-     "a": 3,
+     "a": 5,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/610965_pic.jpg"
@@ -3294,12 +3306,24 @@
      "number": null,
      "pos": "-",
      "born": "'04",
-     "gp": 5,
+     "gp": 6,
      "g": 4,
-     "a": 4,
+     "a": 6,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614535_pic.JPG"
+    },
+    {
+     "name": "Georgiy Osadchyy",
+     "number": null,
+     "pos": "-",
+     "born": "'03",
+     "gp": 2,
+     "g": 3,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/338222_pic.jpeg"
     },
     {
      "name": "Luca Alfred Attilio Caffaro",
@@ -3312,18 +3336,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/595833_pic.jpg"
-    },
-    {
-     "name": "Silas Hussey",
-     "number": null,
-     "pos": "-",
-     "born": "'04",
-     "gp": 3,
-     "g": 2,
-     "a": 2,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/611052_pic.JPG"
     },
     {
      "name": "Eli Press",
@@ -3342,9 +3354,9 @@
      "number": 9,
      "pos": "-",
      "born": "'82",
-     "gp": 5,
+     "gp": 6,
      "g": 2,
-     "a": 3,
+     "a": 4,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/148977_pic.jpg"
@@ -3372,18 +3384,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/601648_pic.jpeg"
-    },
-    {
-     "name": "Georgiy Osadchyy",
-     "number": null,
-     "pos": "-",
-     "born": "'03",
-     "gp": 1,
-     "g": 1,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/338222_pic.jpeg"
     },
     {
      "name": "Tim Sowerby",
@@ -3420,6 +3420,30 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/166537_pic.jpeg"
+    },
+    {
+     "name": "Rafik Shehata",
+     "number": null,
+     "pos": "-",
+     "born": "'05",
+     "gp": 2,
+     "g": 1,
+     "a": 1,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/609503_pic.jpeg"
+    },
+    {
+     "name": "Jonah Pang",
+     "number": null,
+     "pos": "-",
+     "born": "'99",
+     "gp": 2,
+     "g": 0,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/166531_pic.jpeg"
     },
     {
      "name": "Ben Webster",
@@ -3470,18 +3494,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/135808_pic.JPG"
     },
     {
-     "name": "Jonah Pang",
-     "number": null,
-     "pos": "-",
-     "born": "'99",
-     "gp": 1,
-     "g": 0,
-     "a": 1,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/166531_pic.jpeg"
-    },
-    {
      "name": "Ryan Rogers",
      "number": null,
      "pos": "-",
@@ -3492,18 +3504,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/148983_pic.jpg"
-    },
-    {
-     "name": "Rafik Shehata",
-     "number": null,
-     "pos": "-",
-     "born": "'05",
-     "gp": 1,
-     "g": 0,
-     "a": 1,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/609503_pic.jpeg"
     },
     {
      "name": "Marko Basic",
@@ -4066,9 +4066,9 @@
      "number": 19,
      "pos": "-",
      "born": "'82",
-     "gp": 4,
-     "g": 5,
-     "a": 4,
+     "gp": 7,
+     "g": 12,
+     "a": 5,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127477_pic.jpg"
@@ -4078,8 +4078,8 @@
      "number": 23,
      "pos": "-",
      "born": "'82",
-     "gp": 5,
-     "g": 5,
+     "gp": 6,
+     "g": 8,
      "a": 6,
      "yc": 0,
      "rc": 0,
@@ -4090,9 +4090,9 @@
      "number": 33,
      "pos": "-",
      "born": "'90",
-     "gp": 2,
-     "g": 2,
-     "a": 2,
+     "gp": 4,
+     "g": 3,
+     "a": 3,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/335299_pic.jpg"
@@ -4110,16 +4110,40 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/252814_pic.jpg"
     },
     {
-     "name": "Mark Gomes",
-     "number": 16,
+     "name": "Jivan Sahota",
+     "number": 8,
      "pos": "-",
-     "born": "'84",
+     "born": "'89",
+     "gp": 2,
+     "g": 2,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/297559_pic.jpeg"
+    },
+    {
+     "name": "Derrick Chow",
+     "number": 15,
+     "pos": "-",
+     "born": "'83",
+     "gp": 3,
+     "g": 2,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/125763_pic.jpg"
+    },
+    {
+     "name": "Guilherme Duarte Ferreira",
+     "number": 4,
+     "pos": "-",
+     "born": "'85",
      "gp": 1,
      "g": 1,
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/134637_pic.png"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/610435_pic.jpeg"
     },
     {
      "name": "Adam Larbi",
@@ -4146,18 +4170,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/338625_pic.jpeg"
     },
     {
-     "name": "Jivan Sahota",
-     "number": 8,
-     "pos": "-",
-     "born": "'89",
-     "gp": 1,
-     "g": 1,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/297559_pic.jpeg"
-    },
-    {
      "name": "Eric Claassen",
      "number": 10,
      "pos": "-",
@@ -4170,16 +4182,16 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128436_pic.jpg"
     },
     {
-     "name": "Derrick Chow",
-     "number": 15,
+     "name": "Mark Gomes",
+     "number": 16,
      "pos": "-",
-     "born": "'83",
-     "gp": 1,
-     "g": 0,
-     "a": 1,
+     "born": "'84",
+     "gp": 3,
+     "g": 1,
+     "a": 3,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/125763_pic.jpg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/134637_pic.png"
     },
     {
      "name": "Rob Turner",
@@ -4216,18 +4228,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/611177_pic.jpg"
-    },
-    {
-     "name": "Guilherme Duarte Ferreira",
-     "number": 4,
-     "pos": "-",
-     "born": "'85",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/610435_pic.jpeg"
     },
     {
      "name": "Mike Hamilton",
@@ -5418,12 +5418,24 @@
      "number": 6,
      "pos": "-",
      "born": "'88",
-     "gp": 6,
+     "gp": 7,
      "g": 6,
-     "a": 8,
+     "a": 9,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/175530_pic.png"
+    },
+    {
+     "name": "Danen Sangha",
+     "number": 7,
+     "pos": "-",
+     "born": "'88",
+     "gp": 2,
+     "g": 3,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129138_pic.JPG"
     },
     {
      "name": "Chris Rowley",
@@ -5438,16 +5450,16 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129223_pic.jpg"
     },
     {
-     "name": "Danen Sangha",
-     "number": 7,
+     "name": "Russell Neal",
+     "number": 3,
      "pos": "-",
-     "born": "'88",
-     "gp": 1,
+     "born": "'81",
+     "gp": 3,
      "g": 2,
-     "a": 0,
+     "a": 1,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129138_pic.JPG"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128955_pic.JPG"
     },
     {
      "name": "Graham Plant",
@@ -5462,18 +5474,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/337692_pic.jpg"
     },
     {
-     "name": "Gregory Bernardini Essaoulov",
-     "number": 23,
-     "pos": "-",
-     "born": "'88",
-     "gp": 5,
-     "g": 2,
-     "a": 3,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/174946_pic.JPG"
-    },
-    {
      "name": "Michael Henniger",
      "number": 11,
      "pos": "-",
@@ -5484,6 +5484,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/130363_pic.JPG"
+    },
+    {
+     "name": "Gregory Bernardini Essaoulov",
+     "number": 23,
+     "pos": "-",
+     "born": "'88",
+     "gp": 6,
+     "g": 2,
+     "a": 4,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/174946_pic.JPG"
     },
     {
      "name": "Steven Bicego",
@@ -5520,18 +5532,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/130716_pic.JPG"
-    },
-    {
-     "name": "Russell Neal",
-     "number": 3,
-     "pos": "-",
-     "born": "'81",
-     "gp": 2,
-     "g": 1,
-     "a": 1,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128955_pic.JPG"
     },
     {
      "name": "Simon Plath",
@@ -5758,8 +5758,8 @@
      "number": 10,
      "pos": "-",
      "born": "'91",
-     "gp": 9,
-     "g": 11,
+     "gp": 11,
+     "g": 16,
      "a": 8,
      "yc": 0,
      "rc": 0,
@@ -5770,36 +5770,72 @@
      "number": 12,
      "pos": "-",
      "born": "'88",
-     "gp": 2,
-     "g": 5,
-     "a": 0,
+     "gp": 4,
+     "g": 6,
+     "a": 1,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127475_pic.jpg"
     },
     {
-     "name": "Preston Yan",
-     "number": 23,
+     "name": "Benny Sio",
+     "number": 22,
      "pos": "-",
-     "born": "'90",
-     "gp": 3,
-     "g": 4,
-     "a": 1,
+     "born": "'89",
+     "gp": 7,
+     "g": 5,
+     "a": 5,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129081_pic.jpg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127582_pic.jpeg"
     },
     {
      "name": "Adam Scoble",
      "number": 17,
      "pos": "-",
      "born": "'79",
-     "gp": 1,
+     "gp": 3,
+     "g": 4,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128759_pic.JPG"
+    },
+    {
+     "name": "Preston Yan",
+     "number": 23,
+     "pos": "-",
+     "born": "'90",
+     "gp": 4,
+     "g": 4,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129081_pic.jpg"
+    },
+    {
+     "name": "Jon MacPherson",
+     "number": 19,
+     "pos": "-",
+     "born": "'81",
+     "gp": 2,
+     "g": 3,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128768_pic.jpg"
+    },
+    {
+     "name": "Roman Galperin",
+     "number": 7,
+     "pos": "-",
+     "born": "'82",
+     "gp": 2,
      "g": 3,
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128759_pic.JPG"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/277848_pic.jpg"
     },
     {
      "name": "Jacky Hau",
@@ -5818,60 +5854,24 @@
      "number": 9,
      "pos": "-",
      "born": "'77",
-     "gp": 4,
+     "gp": 6,
      "g": 3,
-     "a": 4,
+     "a": 7,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128115_pic.jpeg"
-    },
-    {
-     "name": "Benny Sio",
-     "number": 22,
-     "pos": "-",
-     "born": "'89",
-     "gp": 5,
-     "g": 3,
-     "a": 4,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127582_pic.jpeg"
-    },
-    {
-     "name": "Roman Galperin",
-     "number": 7,
-     "pos": "-",
-     "born": "'82",
-     "gp": 1,
-     "g": 2,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/277848_pic.jpg"
     },
     {
      "name": "Dave MacPherson",
      "number": 3,
      "pos": "-",
      "born": "'84",
-     "gp": 2,
+     "gp": 3,
      "g": 2,
-     "a": 2,
+     "a": 3,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129074_pic.jpg"
-    },
-    {
-     "name": "Jon MacPherson",
-     "number": 19,
-     "pos": "-",
-     "born": "'81",
-     "gp": 1,
-     "g": 1,
-     "a": 1,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128768_pic.jpg"
     },
     {
      "name": "Ryan Dash",
@@ -5898,13 +5898,49 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/125562_pic.jpg"
     },
     {
+     "name": "ANTHONY MCCULLOUGH",
+     "number": 28,
+     "pos": "-",
+     "born": "'90",
+     "gp": 1,
+     "g": 1,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/146445_pic.jpg"
+    },
+    {
+     "name": "Wesley Yu",
+     "number": 5,
+     "pos": "-",
+     "born": "'88",
+     "gp": 2,
+     "g": 1,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127961_pic.jpg"
+    },
+    {
+     "name": "Ka Chun Cheung",
+     "number": 24,
+     "pos": "-",
+     "born": "'87",
+     "gp": 4,
+     "g": 1,
+     "a": 4,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127619_pic.jpg"
+    },
+    {
      "name": "Rogelio Duran",
      "number": 27,
      "pos": "-",
      "born": "'77",
-     "gp": 3,
+     "gp": 4,
      "g": 1,
-     "a": 3,
+     "a": 4,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128751_pic.jpg"
@@ -5914,24 +5950,12 @@
      "number": 13,
      "pos": "-",
      "born": "'71",
-     "gp": 3,
-     "g": 0,
-     "a": 5,
+     "gp": 5,
+     "g": 1,
+     "a": 7,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/124828_pic.jpg"
-    },
-    {
-     "name": "Ka Chun Cheung",
-     "number": 24,
-     "pos": "-",
-     "born": "'87",
-     "gp": 3,
-     "g": 0,
-     "a": 4,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127619_pic.jpg"
     },
     {
      "name": "Stanley Tsui",
@@ -5968,18 +5992,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128612_pic.jpeg"
-    },
-    {
-     "name": "Wesley Yu",
-     "number": 5,
-     "pos": "-",
-     "born": "'88",
-     "gp": 1,
-     "g": 0,
-     "a": 1,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/127961_pic.jpg"
     },
     {
      "name": "Ranj Bains",
@@ -6028,18 +6040,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129086_pic.jpg"
-    },
-    {
-     "name": "ANTHONY MCCULLOUGH",
-     "number": 28,
-     "pos": "-",
-     "born": "'90",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/146445_pic.jpg"
     },
     {
      "name": "Peter Procter",
@@ -6118,13 +6118,37 @@
    ],
    "players": [
     {
+     "name": "Klyde De Souza",
+     "number": null,
+     "pos": "-",
+     "born": "'08",
+     "gp": 4,
+     "g": 3,
+     "a": 2,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/596826_pic.jpeg"
+    },
+    {
+     "name": "Nathan Manda",
+     "number": null,
+     "pos": "-",
+     "born": "'03",
+     "gp": 5,
+     "g": 3,
+     "a": 6,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/543074_pic.png"
+    },
+    {
      "name": "Connor Brodie",
      "number": null,
      "pos": "-",
      "born": "'03",
-     "gp": 4,
+     "gp": 5,
      "g": 3,
-     "a": 3,
+     "a": 5,
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/346297_pic.jpeg"
@@ -6154,18 +6178,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/236243_pic.jpg"
     },
     {
-     "name": "Klyde De Souza",
-     "number": null,
-     "pos": "-",
-     "born": "'08",
-     "gp": 3,
-     "g": 2,
-     "a": 2,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/596826_pic.jpeg"
-    },
-    {
      "name": "Jordan Dhalla",
      "number": null,
      "pos": "-",
@@ -6176,18 +6188,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/236332_pic.jpg"
-    },
-    {
-     "name": "Nathan Manda",
-     "number": null,
-     "pos": "-",
-     "born": "'03",
-     "gp": 4,
-     "g": 2,
-     "a": 6,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/543074_pic.png"
     },
     {
      "name": "Zev Anderson",
