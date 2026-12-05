@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T19:04:42Z",
+ "updatedAt": "2026-12-05T02:27:31Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -7083,7 +7083,19 @@
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614812_pic.jpeg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/621814_pic.jpeg"
+    },
+    {
+     "name": "Levi Fortune",
+     "number": null,
+     "pos": "-",
+     "born": "'06",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": ""
     },
     {
      "name": "Jeevan Johal",
@@ -7228,6 +7240,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614418_pic.jpg"
+    },
+    {
+     "name": "Abdullah Najar",
+     "number": null,
+     "pos": "-",
+     "born": "-",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614957_pic.jpeg"
     },
     {
      "name": "Gaven Padda",
