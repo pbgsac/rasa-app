@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:31:30Z",
+ "updatedAt": "2026-12-06T21:53:37Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -6119,7 +6119,7 @@
    "players": [
     {
      "name": "Klyde De Souza",
-     "number": null,
+     "number": 2,
      "pos": "-",
      "born": "'08",
      "gp": 4,
@@ -6131,7 +6131,7 @@
     },
     {
      "name": "Nathan Manda",
-     "number": null,
+     "number": 11,
      "pos": "-",
      "born": "'03",
      "gp": 5,
@@ -6143,7 +6143,7 @@
     },
     {
      "name": "Connor Brodie",
-     "number": null,
+     "number": 14,
      "pos": "-",
      "born": "'03",
      "gp": 5,
@@ -6155,7 +6155,7 @@
     },
     {
      "name": "Santiago Carvalheiro-Nunes",
-     "number": null,
+     "number": 7,
      "pos": "-",
      "born": "'98",
      "gp": 2,
@@ -6167,7 +6167,7 @@
     },
     {
      "name": "Quinn Whyte",
-     "number": null,
+     "number": 25,
      "pos": "-",
      "born": "'00",
      "gp": 2,
@@ -6179,7 +6179,7 @@
     },
     {
      "name": "Jordan Dhalla",
-     "number": null,
+     "number": 23,
      "pos": "-",
      "born": "'97",
      "gp": 3,
@@ -6191,7 +6191,7 @@
     },
     {
      "name": "Zev Anderson",
-     "number": null,
+     "number": 9,
      "pos": "-",
      "born": "'08",
      "gp": 1,
@@ -6215,7 +6215,7 @@
     },
     {
      "name": "Charlie Rowley",
-     "number": null,
+     "number": 27,
      "pos": "-",
      "born": "'08",
      "gp": 1,
@@ -6239,7 +6239,7 @@
     },
     {
      "name": "Anton Maslov",
-     "number": null,
+     "number": 10,
      "pos": "-",
      "born": "'03",
      "gp": 1,
@@ -6251,7 +6251,7 @@
     },
     {
      "name": "Shan-Abbas Pasha",
-     "number": null,
+     "number": 3,
      "pos": "-",
      "born": "'08",
      "gp": 1,
@@ -6275,7 +6275,7 @@
     },
     {
      "name": "Jamie DuPont",
-     "number": null,
+     "number": 4,
      "pos": "-",
      "born": "'06",
      "gp": 0,
@@ -6287,8 +6287,8 @@
     },
     {
      "name": "Emilio Flores",
-     "number": null,
-     "pos": "-",
+     "number": 1,
+     "pos": "GK",
      "born": "'98",
      "gp": 0,
      "g": 0,
@@ -6371,7 +6371,7 @@
     },
     {
      "name": "Liam Lynch",
-     "number": null,
+     "number": 22,
      "pos": "-",
      "born": "'03",
      "gp": 0,
@@ -6383,7 +6383,7 @@
     },
     {
      "name": "Tom MacIntyre",
-     "number": null,
+     "number": 24,
      "pos": "-",
      "born": "'02",
      "gp": 0,
@@ -6407,7 +6407,7 @@
     },
     {
      "name": "Trevor Man",
-     "number": null,
+     "number": 16,
      "pos": "-",
      "born": "'93",
      "gp": 0,
@@ -6431,7 +6431,7 @@
     },
     {
      "name": "Liam Rowley",
-     "number": null,
+     "number": 26,
      "pos": "-",
      "born": "'03",
      "gp": 0,
@@ -6455,7 +6455,7 @@
     },
     {
      "name": "Andrew Wong",
-     "number": null,
+     "number": 5,
      "pos": "-",
      "born": "'90",
      "gp": 0,
