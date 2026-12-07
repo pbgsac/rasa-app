@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T21:53:37Z",
+ "updatedAt": "2026-12-07T15:23:48Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -2951,8 +2951,8 @@
     },
     {
      "name": "Mohammed Abusbeaa",
-     "number": null,
-     "pos": "CB",
+     "number": 33,
+     "pos": "CDM",
      "born": "'90",
      "gp": 0,
      "g": 0,
@@ -3012,7 +3012,7 @@
     {
      "name": "Sean Dhaliwal",
      "number": 17,
-     "pos": "RW",
+     "pos": "LB",
      "born": "'03",
      "gp": 0,
      "g": 0,
@@ -3059,7 +3059,7 @@
     },
     {
      "name": "Basel Hejazi",
-     "number": null,
+     "number": 7,
      "pos": "CM",
      "born": "'04",
      "gp": 0,
@@ -3144,7 +3144,7 @@
     {
      "name": "Hayden Reid",
      "number": 10,
-     "pos": "ST",
+     "pos": "LW",
      "born": "'05",
      "gp": 0,
      "g": 0,
@@ -3155,8 +3155,8 @@
     },
     {
      "name": "Aidan Sanders",
-     "number": null,
-     "pos": "-",
+     "number": 59,
+     "pos": "RB",
      "born": "'04",
      "gp": 0,
      "g": 0,
