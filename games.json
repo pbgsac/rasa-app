@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/schedules.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-12-07T15:23:48Z",
+ "updatedAt": "2026-12-08T05:02:12Z",
  "games": [
   {
    "date": "2026-09-10",
@@ -2116,7 +2116,9 @@
    "number": "m-14-36",
    "gameId": "2580367",
    "status": "",
-   "officials": []
+   "officials": [
+    "Dusko Jovic"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -2129,7 +2131,9 @@
    "number": "m-14-37 / 2-13-C19",
    "gameId": "2580368",
    "status": "",
-   "officials": []
+   "officials": [
+    "Sean Davies"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -2142,7 +2146,9 @@
    "number": "m-14-38 / 2-13-C20",
    "gameId": "2580369",
    "status": "",
-   "officials": []
+   "officials": [
+    "Ernesto De Marco"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -2155,7 +2161,11 @@
    "number": "d1-14-53",
    "gameId": "2579607",
    "status": "",
-   "officials": []
+   "officials": [
+    "Mike Laing",
+    "Gavin Laing",
+    "Spencer Brown"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2168,7 +2178,11 @@
    "number": "d1-14-54",
    "gameId": "2579608",
    "status": "",
-   "officials": []
+   "officials": [
+    "billy Cheng",
+    "Darman Nair",
+    "Dheeran Nair"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2181,7 +2195,9 @@
    "number": "d1-14-55",
    "gameId": "2579609",
    "status": "",
-   "officials": []
+   "officials": [
+    "bob briza"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2194,7 +2210,11 @@
    "number": "d1-14-56",
    "gameId": "2579610",
    "status": "",
-   "officials": []
+   "officials": [
+    "Conor Niemi",
+    "Mike Lynch",
+    "Dheeran Nair"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2207,20 +2227,24 @@
    "number": "d2-13-49",
    "gameId": "2579634",
    "status": "",
-   "officials": []
+   "officials": [
+    "Harry Rahiman"
+   ]
   },
   {
    "date": "2026-12-13",
    "time": "13:00",
    "home": "EPFC LIONS",
    "away": "CLUB IRELAND R.",
-   "venue": "MacNeil - South",
+   "venue": "TBA",
    "homeScore": null,
    "awayScore": null,
    "number": "d2-13-50",
    "gameId": "2579635",
    "status": "",
-   "officials": []
+   "officials": [
+    "Bruce Yung"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2233,7 +2257,9 @@
    "number": "d2-13-51",
    "gameId": "2579636",
    "status": "",
-   "officials": []
+   "officials": [
+    "Kanwal Sangha"
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2246,7 +2272,9 @@
    "number": "d2-13-52",
    "gameId": "2579637",
    "status": "",
-   "officials": []
+   "officials": [
+    "Emre Ogutcen"
+   ]
   },
   {
    "date": "2026-12-16",
