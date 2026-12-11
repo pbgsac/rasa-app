@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T05:53:52Z",
+ "updatedAt": "2026-12-11T23:31:32Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -2143,18 +2143,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128519_pic.jpeg"
     },
     {
-     "name": "Aidan Cook",
-     "number": null,
-     "pos": "-",
-     "born": "'02",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/613598_pic.jpeg"
-    },
-    {
      "name": "Taylor Crain",
      "number": null,
      "pos": "-",
@@ -2177,18 +2165,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/129042_pic.jpeg"
-    },
-    {
-     "name": "Andrew England",
-     "number": null,
-     "pos": "-",
-     "born": "'94",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/611253_pic.jpg"
     },
     {
      "name": "Nolan Findlay",
@@ -2227,18 +2203,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/490839_pic.jpg"
     },
     {
-     "name": "Jagroop Gosal",
-     "number": null,
-     "pos": "-",
-     "born": "'94",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/613444_pic.jpeg"
-    },
-    {
      "name": "Raul Gracida",
      "number": null,
      "pos": "-",
@@ -2249,18 +2213,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/615153_pic.jpeg"
-    },
-    {
-     "name": "Dawson Harris",
-     "number": null,
-     "pos": "-",
-     "born": "'02",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/613599_pic.jpg"
     },
     {
      "name": "Lincoln Holbeche",
@@ -2357,18 +2309,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/128506_pic.JPG"
-    },
-    {
-     "name": "Jake Meijer",
-     "number": null,
-     "pos": "-",
-     "born": "'01",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/611617_pic.jpeg"
     },
     {
      "name": "Marco Moretto",
@@ -7372,6 +7312,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614421_pic.jpg"
+    },
+    {
+     "name": "Nikhil Verma",
+     "number": null,
+     "pos": "-",
+     "born": "'99",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/615528_pic.jpg"
     },
     {
      "name": "Ken Virk",
