@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/schedules.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-12-11T23:31:32Z",
+ "updatedAt": "2026-12-12T14:49:26Z",
  "games": [
   {
    "date": "2026-09-10",
@@ -2145,7 +2145,7 @@
    "awayScore": null,
    "number": "d1-14-53",
    "gameId": "2579607",
-   "status": "",
+   "status": "-",
    "officials": [
     "Mike Laing",
     "Gavin Laing",
