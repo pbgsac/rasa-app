@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T06:26:40Z",
+ "updatedAt": "2026-12-13T23:49:02Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -6870,6 +6870,18 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/397209_pic.jpg"
     },
     {
+     "name": "Ummar Animon",
+     "number": null,
+     "pos": "-",
+     "born": "'03",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622752_pic.jpeg"
+    },
+    {
      "name": "Affan Askar",
      "number": null,
      "pos": "-",
@@ -7347,7 +7359,7 @@
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/615528_pic.jpg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622575_pic.jpeg"
     },
     {
      "name": "Ken Virk",
@@ -7371,7 +7383,7 @@
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": ""
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622679_pic.jpg"
     }
    ]
   }
