@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:31:32Z",
+ "updatedAt": "2026-12-13T06:26:40Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -7005,7 +7005,7 @@
      "name": "Abdalla Elmaddah",
      "number": 77,
      "pos": "-",
-     "born": "-",
+     "born": "'05",
      "gp": 0,
      "g": 0,
      "a": 0,
@@ -7071,7 +7071,7 @@
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614824_pic.jpg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/371847_pic.jpeg"
     },
     {
      "name": "Rav Johal",
@@ -7096,6 +7096,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614812_pic.jpeg"
+    },
+    {
+     "name": "Ryan Jung",
+     "number": null,
+     "pos": "-",
+     "born": "'03",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622678_pic.jpg"
     },
     {
      "name": "Aayan Khan",
@@ -7287,7 +7299,19 @@
      "a": 0,
      "yc": 0,
      "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/615989_pic.jpeg"
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622677_pic.png"
+    },
+    {
+     "name": "Daniel Sia",
+     "number": null,
+     "pos": "-",
+     "born": "'02",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": ""
     },
     {
      "name": "Harsimran Singh",
@@ -7336,6 +7360,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/615528_pic.jpg"
+    },
+    {
+     "name": "William William",
+     "number": null,
+     "pos": "-",
+     "born": "'04",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": ""
     }
    ]
   }
