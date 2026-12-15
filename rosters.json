@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T23:49:02Z",
+ "updatedAt": "2026-12-15T11:28:15Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -7194,6 +7194,18 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/614824_pic.jpg"
     },
     {
+     "name": "William Marathon",
+     "number": null,
+     "pos": "-",
+     "born": "'04",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622679_pic.jpg"
+    },
+    {
      "name": "Jaspreet Minhas",
      "number": 97,
      "pos": "-",
@@ -7372,18 +7384,6 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/615528_pic.jpg"
-    },
-    {
-     "name": "William William",
-     "number": null,
-     "pos": "-",
-     "born": "'04",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622679_pic.jpg"
     }
    ]
   }

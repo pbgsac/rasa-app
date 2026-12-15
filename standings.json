@@ -1,23 +1,23 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/standings.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-12-10T10:25:34Z",
+ "updatedAt": "2026-12-15T11:28:15Z",
  "divisions": [
   {
    "name": "Division 1",
    "rows": [
     {
      "team": "RFC HIBS",
-     "gp": 13,
-     "w": 11,
+     "gp": 14,
+     "w": 12,
      "l": 1,
      "t": 1,
      "d": 0,
-     "pts": 34,
-     "gf": 48,
+     "pts": 37,
+     "gf": 51,
      "ga": 10,
-     "diff": 38,
-     "streak": "W6"
+     "diff": 41,
+     "streak": "W7"
     },
     {
      "team": "Richmond All Blacks",
@@ -34,55 +34,55 @@
     },
     {
      "team": "AC Richmond",
-     "gp": 12,
+     "gp": 13,
      "w": 9,
-     "l": 2,
+     "l": 3,
      "t": 1,
      "d": 0,
      "pts": 28,
      "gf": 47,
-     "ga": 13,
-     "diff": 34,
-     "streak": "W4"
+     "ga": 16,
+     "diff": 31,
+     "streak": "L1"
     },
     {
      "team": "United FC",
-     "gp": 13,
-     "w": 6,
+     "gp": 14,
+     "w": 7,
      "l": 6,
      "t": 1,
      "d": 0,
-     "pts": 19,
-     "gf": 26,
+     "pts": 22,
+     "gf": 29,
      "ga": 24,
-     "diff": 2,
-     "streak": "W1"
+     "diff": 5,
+     "streak": "W2"
     },
     {
      "team": "Unicorn FC",
-     "gp": 13,
-     "w": 5,
+     "gp": 14,
+     "w": 6,
      "l": 7,
      "t": 1,
      "d": 0,
-     "pts": 16,
-     "gf": 27,
-     "ga": 38,
-     "diff": -11,
-     "streak": "T1"
+     "pts": 19,
+     "gf": 30,
+     "ga": 40,
+     "diff": -10,
+     "streak": "W1"
     },
     {
      "team": "Rangers FC",
-     "gp": 13,
+     "gp": 14,
      "w": 2,
-     "l": 10,
+     "l": 11,
      "t": 1,
      "d": 0,
      "pts": 7,
-     "gf": 9,
-     "ga": 40,
-     "diff": -31,
-     "streak": "L2"
+     "gf": 11,
+     "ga": 43,
+     "diff": -32,
+     "streak": "L3"
     },
     {
      "team": "Heatherbrae",
@@ -99,22 +99,35 @@
     },
     {
      "team": "Freebird FC",
-     "gp": 13,
+     "gp": 14,
      "w": 1,
-     "l": 10,
+     "l": 11,
      "t": 2,
      "d": 0,
      "pts": 5,
      "gf": 11,
-     "ga": 62,
-     "diff": -51,
-     "streak": "L5"
+     "ga": 65,
+     "diff": -54,
+     "streak": "L6"
     }
    ]
   },
   {
    "name": "Division 2",
    "rows": [
+    {
+     "team": "Richlads FC",
+     "gp": 14,
+     "w": 8,
+     "l": 2,
+     "t": 4,
+     "d": 0,
+     "pts": 28,
+     "gf": 55,
+     "ga": 19,
+     "diff": 36,
+     "streak": "W1"
+    },
     {
      "team": "Hammers FC",
      "gp": 14,
@@ -127,19 +140,6 @@
      "ga": 27,
      "diff": 18,
      "streak": "W1"
-    },
-    {
-     "team": "Richlads FC",
-     "gp": 13,
-     "w": 7,
-     "l": 2,
-     "t": 4,
-     "d": 0,
-     "pts": 25,
-     "gf": 49,
-     "ga": 18,
-     "diff": 31,
-     "streak": "T1"
     },
     {
      "team": "RUFC Graduates",
@@ -156,16 +156,16 @@
     },
     {
      "team": "Club Ireland Rovers",
-     "gp": 13,
-     "w": 5,
+     "gp": 14,
+     "w": 6,
      "l": 3,
      "t": 5,
      "d": 0,
-     "pts": 20,
-     "gf": 23,
+     "pts": 23,
+     "gf": 32,
      "ga": 25,
-     "diff": -2,
-     "streak": "T1"
+     "diff": 7,
+     "streak": "W1"
     },
     {
      "team": "EPFC Lions",
@@ -208,16 +208,16 @@
     },
     {
      "team": "West Coast Current",
-     "gp": 13,
+     "gp": 14,
      "w": 0,
-     "l": 12,
+     "l": 13,
      "t": 1,
      "d": 0,
      "pts": 1,
      "gf": 7,
-     "ga": 99,
-     "diff": -92,
-     "streak": "L8"
+     "ga": 108,
+     "diff": -101,
+     "streak": "L9"
     }
    ]
   },
@@ -239,42 +239,42 @@
     },
     {
      "team": "Richmond Old Blacks",
-     "gp": 13,
-     "w": 8,
+     "gp": 14,
+     "w": 9,
      "l": 4,
      "t": 1,
      "d": 0,
-     "pts": 25,
-     "gf": 60,
-     "ga": 20,
-     "diff": 40,
-     "streak": "W3"
+     "pts": 28,
+     "gf": 64,
+     "ga": 21,
+     "diff": 43,
+     "streak": "W4"
     },
     {
      "team": "Rain City Gunners",
-     "gp": 12,
+     "gp": 13,
      "w": 6,
-     "l": 4,
+     "l": 5,
      "t": 2,
      "d": 0,
      "pts": 20,
-     "gf": 36,
-     "ga": 28,
-     "diff": 8,
-     "streak": "T1"
+     "gf": 37,
+     "ga": 32,
+     "diff": 5,
+     "streak": "L1"
     },
     {
      "team": "Glory FC",
-     "gp": 12,
+     "gp": 13,
      "w": 0,
-     "l": 11,
+     "l": 12,
      "t": 1,
      "d": 0,
      "pts": 1,
-     "gf": 10,
-     "ga": 59,
-     "diff": -49,
-     "streak": "L6"
+     "gf": 11,
+     "ga": 65,
+     "diff": -54,
+     "streak": "L7"
     }
    ]
   }
