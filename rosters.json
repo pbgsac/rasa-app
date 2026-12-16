@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T11:28:15Z",
+ "updatedAt": "2026-12-16T05:57:47Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -1589,6 +1589,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/559787_pic.jpeg"
+    },
+    {
+     "name": "Choi Ho Lam",
+     "number": null,
+     "pos": "-",
+     "born": "'94",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/622998_pic.jpg"
     },
     {
      "name": "Virgil Leung",
