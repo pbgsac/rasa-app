@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:57:47Z",
+ "updatedAt": "2026-12-16T17:15:45Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -1592,7 +1592,7 @@
     },
     {
      "name": "Choi Ho Lam",
-     "number": null,
+     "number": 12,
      "pos": "-",
      "born": "'94",
      "gp": 0,
