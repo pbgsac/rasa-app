@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/standings.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-12-15T11:28:15Z",
+ "updatedAt": "2026-12-17T19:01:36Z",
  "divisions": [
   {
    "name": "Division 1",
@@ -116,6 +116,19 @@
    "name": "Division 2",
    "rows": [
     {
+     "team": "Hammers FC",
+     "gp": 15,
+     "w": 9,
+     "l": 2,
+     "t": 4,
+     "d": 0,
+     "pts": 31,
+     "gf": 58,
+     "ga": 27,
+     "diff": 31,
+     "streak": "W2"
+    },
+    {
      "team": "Richlads FC",
      "gp": 14,
      "w": 8,
@@ -129,30 +142,17 @@
      "streak": "W1"
     },
     {
-     "team": "Hammers FC",
+     "team": "RUFC Graduates",
      "gp": 14,
      "w": 8,
-     "l": 2,
-     "t": 4,
-     "d": 0,
-     "pts": 28,
-     "gf": 45,
-     "ga": 27,
-     "diff": 18,
-     "streak": "W1"
-    },
-    {
-     "team": "RUFC Graduates",
-     "gp": 13,
-     "w": 7,
      "l": 3,
      "t": 3,
      "d": 0,
-     "pts": 24,
-     "gf": 54,
+     "pts": 27,
+     "gf": 56,
      "ga": 22,
-     "diff": 32,
-     "streak": "W4"
+     "diff": 34,
+     "streak": "W5"
     },
     {
      "team": "Club Ireland Rovers",
@@ -226,16 +226,16 @@
    "rows": [
     {
      "team": "Richmond Athletics FC",
-     "gp": 12,
+     "gp": 13,
      "w": 11,
-     "l": 1,
+     "l": 2,
      "t": 0,
      "d": 0,
      "pts": 33,
      "gf": 46,
-     "ga": 17,
-     "diff": 29,
-     "streak": "W1"
+     "ga": 19,
+     "diff": 27,
+     "streak": "L1"
     },
     {
      "team": "Richmond Old Blacks",
@@ -265,16 +265,16 @@
     },
     {
      "team": "Glory FC",
-     "gp": 13,
+     "gp": 14,
      "w": 0,
-     "l": 12,
+     "l": 13,
      "t": 1,
      "d": 0,
      "pts": 1,
      "gf": 11,
-     "ga": 65,
-     "diff": -54,
-     "streak": "L7"
+     "ga": 78,
+     "diff": -67,
+     "streak": "L8"
     }
    ]
   }
