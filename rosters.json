@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:15:45Z",
+ "updatedAt": "2026-12-18T05:24:49Z",
  "teams": {
   "AC RICHMOND": {
    "name": "AC Richmond",
@@ -1279,18 +1279,6 @@
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/372345_pic.jpg"
     },
     {
-     "name": "Terry So",
-     "number": null,
-     "pos": "-",
-     "born": "'89",
-     "gp": 0,
-     "g": 0,
-     "a": 0,
-     "yc": 0,
-     "rc": 0,
-     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/449731_pic.jpg"
-    },
-    {
      "name": "Jeff Stephen",
      "number": null,
      "pos": "-",
@@ -1460,7 +1448,7 @@
     },
     {
      "name": "SHUN WANG STEPHEN CHU",
-     "number": null,
+     "number": 2,
      "pos": "-",
      "born": "'79",
      "gp": 0,
@@ -1568,7 +1556,7 @@
     },
     {
      "name": "LAK TAO CHRIST LEE",
-     "number": null,
+     "number": 11,
      "pos": "-",
      "born": "'85",
      "gp": 0,
@@ -1745,6 +1733,18 @@
      "yc": 0,
      "rc": 0,
      "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/612218_pic.jpg"
+    },
+    {
+     "name": "Tsz Fung Wong",
+     "number": null,
+     "pos": "-",
+     "born": "'89",
+     "gp": 0,
+     "g": 0,
+     "a": 0,
+     "yc": 0,
+     "rc": 0,
+     "photo": "https://www.rasasoccer.ca/media/leagues/images/myAccount2/userUploads/profile/623143_pic.jpeg"
     },
     {
      "name": "Chi Tak Yu",
