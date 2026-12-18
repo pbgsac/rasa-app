@@ -1,7 +1,7 @@
 {
  "source": "https://www.rasasoccer.ca/leagues/standings.cfm?clientid=6369&leagueID=27680",
  "season": "Winter 2026-27",
- "updatedAt": "2026-12-17T19:01:36Z",
+ "updatedAt": "2026-12-18T23:43:10Z",
  "divisions": [
   {
    "name": "Division 1",
@@ -21,16 +21,16 @@
     },
     {
      "team": "Richmond All Blacks",
-     "gp": 12,
-     "w": 11,
+     "gp": 13,
+     "w": 12,
      "l": 1,
      "t": 0,
      "d": 0,
-     "pts": 33,
-     "gf": 52,
+     "pts": 36,
+     "gf": 56,
      "ga": 10,
-     "diff": 42,
-     "streak": "W1"
+     "diff": 46,
+     "streak": "W2"
     },
     {
      "team": "AC Richmond",
@@ -86,16 +86,16 @@
     },
     {
      "team": "Heatherbrae",
-     "gp": 13,
+     "gp": 14,
      "w": 1,
-     "l": 9,
+     "l": 10,
      "t": 3,
      "d": 0,
      "pts": 6,
      "gf": 19,
-     "ga": 42,
-     "diff": -23,
-     "streak": "T1"
+     "ga": 46,
+     "diff": -27,
+     "streak": "L1"
     },
     {
      "team": "Freebird FC",
